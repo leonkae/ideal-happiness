@@ -4,7 +4,7 @@ const productSchema = new mongoose.Schema({
     name :{
         type: String,
         required: [true, 'Product name required'],
-        trim: true,
+        trim:   true,
     },
     description: {
         type: String,
@@ -12,7 +12,7 @@ const productSchema = new mongoose.Schema({
         trim: true,
     },
     price:{
-        type:Number,
+        type: Number,
         required: [true, 'Price is required'],
         min:0,
     },
@@ -23,12 +23,12 @@ const productSchema = new mongoose.Schema({
         default:0,
     },
     category:{
-        type:String,
-        trim:True,
+        type: String,
+        trim: true,
     },
     imageUrl:{
-        type:String,
-        trim:true,
+        type: String,
+        trim: true,
     },
     createdAt:{
         type:Date,
